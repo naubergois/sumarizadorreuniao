@@ -1,0 +1,5 @@
+.venv/
+.hf_cache/
+streamlit_8510.log
+__pycache__/
+*.pyc
